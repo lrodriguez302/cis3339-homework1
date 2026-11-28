@@ -1,0 +1,10 @@
+{
+  "name": "cis3339-homework1",
+  "private": true,
+  "workspaces": ["backend", "vue-project"],
+  "scripts": {
+    "build": "npm run build --workspace vue-project",
+    "start": "node backend/server.js",
+    "dev": "npm run dev --workspace vue-project"
+  }
+}
